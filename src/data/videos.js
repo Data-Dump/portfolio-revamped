@@ -6,10 +6,10 @@
  * ─────────────────────────────────────────────
  */
 
-/** 6 vertical (9:16) reels for the grid */
+/** Vertical (9:16) reels for the sliding video gallery */
 export const verticalVideos = [
   {
-    id:          'v3',
+    id:          'v1',
     title:       'Maan Panu — HackJKLU 5.0',
     client:      'JK Lakshmipat University',
     category:    'Event',
@@ -19,7 +19,7 @@ export const verticalVideos = [
     year:        2026,
   },
   {
-    id:          'v5',
+    id:          'v2',
     title:       "Varun Jain — Sabrang '26",
     client:      "Sabrang '26",
     category:    'Event',
@@ -29,27 +29,7 @@ export const verticalVideos = [
     year:        2026,
   },
   {
-    id:          'v1',
-    title:       "JKLU Aarambh '26",
-    client:      'JK Lakshmipat University',
-    category:    'Event',
-    orientation: 'vertical',          // 9:16
-    src:         '/assets/videos/video-29285.mp4',
-    poster:      null,
-    year:        2026,
-  },
-  {
-    id:          'v2',
-    title:       'Keshuji Sweets POV',
-    client:      'Keshuji Sweets',
-    category:    'Food',
-    orientation: 'vertical',
-    src:         '/assets/videos/keshuji-sweets-pov.mp4',
-    poster:      null,
-    year:        2026,
-  },
-  {
-    id:          'v4',
+    id:          'v3',
     title:       "Parichay '26 — Ramp Walk",
     client:      "Parichay '26",
     category:    'Fashion / Event',
@@ -59,7 +39,37 @@ export const verticalVideos = [
     year:        2026,
   },
   {
+    id:          'v4',
+    title:       "Navjot Ahuja — Sabrang '25",
+    client:      "Sabrang '25",
+    category:    'Event',
+    orientation: 'vertical',
+    src:         "/assets/videos/Navjot-Ahuja-sabrang'25.mp4",
+    poster:      null,
+    year:        2025,
+  },
+  {
+    id:          'v5',
+    title:       "JKLU Aarambh '26",
+    client:      'JK Lakshmipat University',
+    category:    'Event',
+    orientation: 'vertical',
+    src:         "/assets/videos/aarambh'26-reel.mp4",
+    poster:      null,
+    year:        2026,
+  },
+  {
     id:          'v6',
+    title:       'Keshuji Sweets POV',
+    client:      'Keshuji Sweets',
+    category:    'Food',
+    orientation: 'vertical',
+    src:         '/assets/videos/keshuji-sweets-pov.mp4',
+    poster:      null,
+    year:        2026,
+  },
+  {
+    id:          'v7',
     title:       "Bappa's Aagman #1",
     client:      'Cultural / Utsav Committee',
     category:    'Event',
