@@ -9,6 +9,26 @@
 /** 6 vertical (9:16) reels for the grid */
 export const verticalVideos = [
   {
+    id:          'v3',
+    title:       'Maan Panu — HackJKLU 5.0',
+    client:      'JK Lakshmipat University',
+    category:    'Event',
+    orientation: 'vertical',
+    src:         '/assets/maan-panu-hackjklu_5.0.mp4',
+    poster:      null,
+    year:        2026,
+  },
+  {
+    id:          'v5',
+    title:       "Varun Jain — Sabrang '26",
+    client:      "Sabrang '26",
+    category:    'Event',
+    orientation: 'vertical',
+    src:         "/assets/varun-jain-sabrang'26.mp4",
+    poster:      null,
+    year:        2026,
+  },
+  {
     id:          'v1',
     title:       "JKLU Aarambh '26",
     client:      'JK Lakshmipat University',
@@ -16,7 +36,6 @@ export const verticalVideos = [
     orientation: 'vertical',          // 9:16
     src:         '/assets/video-29285.mp4',
     poster:      null,
-    tools:       ['DaVinci Resolve'],
     year:        2026,
   },
   {
@@ -27,18 +46,6 @@ export const verticalVideos = [
     orientation: 'vertical',
     src:         '/assets/keshuji-sweets-pov.mp4',
     poster:      null,
-    tools:       ['DaVinci Resolve'],
-    year:        2026,
-  },
-  {
-    id:          'v3',
-    title:       'AreyPuneet — CBSE Roadmap',
-    client:      'AreyPuneet',
-    category:    'Creator',
-    orientation: 'vertical',
-    src:         '/assets/puneet-sir-cbse-vd.mp4',
-    poster:      null,
-    tools:       ['DaVinci Resolve'],
     year:        2026,
   },
   {
@@ -49,18 +56,6 @@ export const verticalVideos = [
     orientation: 'vertical',
     src:         '/assets/parichay26-rampwalk.mp4',
     poster:      null,
-    tools:       ['DaVinci Resolve'],
-    year:        2026,
-  },
-  {
-    id:          'v5',
-    title:       'AreyPuneet — PMFME Scheme',
-    client:      'AreyPuneet',
-    category:    'Creator',
-    orientation: 'vertical',
-    src:         '/assets/video-73645.mp4',
-    poster:      null,
-    tools:       ['DaVinci Resolve'],
     year:        2026,
   },
   {
@@ -71,7 +66,6 @@ export const verticalVideos = [
     orientation: 'vertical',
     src:         '/assets/bappas-aagman-1.mp4',
     poster:      null,
-    tools:       ['DaVinci Resolve'],
     year:        2026,
   },
 ];

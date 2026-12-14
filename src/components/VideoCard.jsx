@@ -131,26 +131,28 @@ export default function VideoCard({ video, onPlay, playingId, onOpen, index }) {
         </p>
 
         {/* Tool tags */}
-        <div style={{ display: 'flex', gap: 4, marginTop: 6, flexWrap: 'wrap' }}>
-          {video.tools.map((t) => (
-            <span
-              key={t}
-              style={{
-                fontFamily:    'var(--font-sans)',
-                fontSize:      '0.5rem',
-                fontWeight:    500,
-                letterSpacing: '0.08em',
-                color:         'rgba(255,255,255,0.4)',
-                border:        '1px solid rgba(255,255,255,0.15)',
-                borderRadius:  '100px',
-                padding:       '2px 8px',
-                textTransform: 'uppercase',
-              }}
-            >
-              {t}
-            </span>
-          ))}
-        </div>
+        {video.tools?.length > 0 && (
+          <div style={{ display: 'flex', gap: 4, marginTop: 6, flexWrap: 'wrap' }}>
+            {video.tools.map((t) => (
+              <span
+                key={t}
+                style={{
+                  fontFamily:    'var(--font-sans)',
+                  fontSize:      '0.5rem',
+                  fontWeight:    500,
+                  letterSpacing: '0.08em',
+                  color:         'rgba(255,255,255,0.4)',
+                  border:        '1px solid rgba(255,255,255,0.15)',
+                  borderRadius:  '100px',
+                  padding:       '2px 8px',
+                  textTransform: 'uppercase',
+                }}
+              >
+                {t}
+              </span>
+            ))}
+          </div>
+        )}
       </div>
 
       {/* Hover "PLAY" label */}
