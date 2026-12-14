@@ -59,11 +59,9 @@ function Counter({ target, suffix = '', label }) {
 /* Skills list */
 const SKILLS = [
   'Cinematography',
+  'Photography',
   'Camera & Lighting',
   'Video Editing',
-  'Motion Graphics',
-  'Colour Grading',
-  'Sound Design',
   'Short-form Reels',
   'Event Filmmaking',
 ]
@@ -182,7 +180,7 @@ export default function About() {
             gap:           '0.6rem',
           }}>
             <span style={{ display: 'inline-block', width: 7, height: 7, borderRadius: '50%', background: 'var(--color-red)' }} />
-            Cinematographer & Video Editor
+            Cinematographer, Photographer & Video Editor
           </p>
 
           {/* Bio */}
@@ -194,10 +192,11 @@ export default function About() {
             marginBottom:'1.5rem',
             maxWidth:   480,
           }}>
-            I am a cinematographer and video editor crafting stories through light,
-            composition, and motion — from behind the lens to the final cut.
-            Specialising in cinematic visuals, narrative pacing, and event films,
-            I bring a sharp eye for rhythm, atmosphere, and visual language to every frame.
+            I am a cinematographer, photographer, and video editor crafting stories
+            through light, composition, and motion — from still frames and behind the
+            lens to the final cut. Specialising in cinematic visuals, narrative pacing,
+            and event coverage, I bring a sharp eye for rhythm, atmosphere, and visual
+            language to every frame.
           </p>
 
           {/* Skills */}

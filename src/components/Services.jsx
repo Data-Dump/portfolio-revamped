@@ -16,34 +16,22 @@ const SERVICES = [
     desc:  'Visual storytelling behind the lens — intentional lighting, dynamic camera movements, and deliberate framing that evoke emotion.',
   },
   {
+    id:    'photography',
+    icon:  '📷',
+    title: 'Photography',
+    desc:  'Atmospheric stills, portraits, and event coverage framed with an eye for natural light, composition, and mood.',
+  },
+  {
     id:    'editing',
     icon:  '✂',
     title: 'Video Editing',
     desc:  'Precise cuts, seamless transitions, and narrative pacing that holds attention from first frame to last.',
   },
   {
-    id:    'motion',
-    icon:  '⚡',
-    title: 'Motion Graphics',
-    desc:  'Animated titles, lower-thirds, and kinetic sequences that add energy and polish to any production.',
-  },
-  {
     id:    'reels',
     icon:  '📱',
     title: 'Reels & Short-form',
     desc:  'Scroll-stopping vertical content optimised for Instagram, YouTube Shorts, and every platform in between.',
-  },
-  {
-    id:    'color',
-    icon:  '🎨',
-    title: 'Colour Grading',
-    desc:  'Cinematic looks crafted in DaVinci Resolve — from warm golden-hour tones to moody, desaturated film stock.',
-  },
-  {
-    id:    'sound',
-    icon:  '🎵',
-    title: 'Sound Design',
-    desc:  'Music selection, SFX layering, and audio balancing that make the visuals feel complete and immersive.',
   },
 ]
 
@@ -99,7 +87,7 @@ export default function Services() {
         <div
           style={{
             display:             'grid',
-            gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 340px), 1fr))',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))',
             gap:                 '1.25rem',
           }}
         >

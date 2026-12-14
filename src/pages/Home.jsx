@@ -7,7 +7,6 @@
 import { useLenis }      from '../hooks/useLenis.js'
 import Navbar            from '../components/Navbar.jsx'
 import Hero              from '../components/Hero.jsx'
-import DividerCard       from '../components/DividerCard.jsx'
 import PhotoGallery      from '../components/PhotoGallery.jsx'
 import VerticalGrid      from '../components/VerticalGrid.jsx'
 import About             from '../components/About.jsx'
@@ -25,7 +24,7 @@ export default function Home() {
   
   /* Make sure the page has a proper title and resets any error-page state */
   useEffect(() => {
-    document.title = 'Kaushal Malvi — Cinematographer & Video Editor'
+    document.title = 'Kaushal Malvi — Cinematographer, Photographer & Video Editor'
   }, [])
 
   return (
@@ -38,20 +37,11 @@ export default function Home() {
       {/* ── 1. Hero ── */}
       <Hero ready={loaded} />
 
-      {/* ── 2. Horizontal Sliding Photo Gallery ── */}
-      <PhotoGallery />
-
-      {/* ── 4. Divider: Recent Work ── */}
-      <DividerCard
-        id="work"
-        topLeft="Portfolio 2026"
-        topRight="Cinematography & Edits"
-        line1="Recent"
-        line2="Work"
-      />
-
-      {/* ── 5. 6-card vertical video grid ── */}
-      <VerticalGrid />
+      {/* ── 2. Work: Photo Gallery + Video Gallery ── */}
+      <div id="work">
+        <PhotoGallery />
+        <VerticalGrid />
+      </div>
 
       {/* ── 6. About ── */}
       <About />

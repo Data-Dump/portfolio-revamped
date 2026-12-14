@@ -267,7 +267,7 @@ export default function Hero({ ready }) {
           />
         </div>
 
-        {/* ── Tagline: // CINEMATOGRAPHER / VIDEO EDITOR / MOTION DESIGNER ── */}
+        {/* ── Tagline: // CINEMATOGRAPHER / PHOTOGRAPHER / VIDEO EDITOR ── */}
         <div
           ref={taglineRef}
           className="absolute bottom-10 left-6 md:left-10 z-40 flex items-start gap-3"
@@ -298,8 +298,8 @@ export default function Hero({ ready }) {
             }}
           >
             <div style={{ color: '#0A0A0A', fontWeight: 700 }}>Cinematographer</div>
+            <div>Photographer</div>
             <div>Video Editor</div>
-            <div>Motion Designer</div>
           </div>
         </div>
 
