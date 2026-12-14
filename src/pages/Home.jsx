@@ -8,6 +8,7 @@ import { useLenis }      from '../hooks/useLenis.js'
 import Navbar            from '../components/Navbar.jsx'
 import Hero              from '../components/Hero.jsx'
 import DividerCard       from '../components/DividerCard.jsx'
+import PhotoGallery      from '../components/PhotoGallery.jsx'
 import VerticalGrid      from '../components/VerticalGrid.jsx'
 import About             from '../components/About.jsx'
 import Services          from '../components/Services.jsx'
@@ -36,6 +37,9 @@ export default function Home() {
 
       {/* ── 1. Hero ── */}
       <Hero ready={loaded} />
+
+      {/* ── 2. Horizontal Sliding Photo Gallery ── */}
+      <PhotoGallery />
 
       {/* ── 4. Divider: Recent Work ── */}
       <DividerCard
